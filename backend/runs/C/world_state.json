@@ -1,0 +1,47 @@
+{
+  "group": "C",
+  "avatar": {
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "facing_yaw": 0.0,
+    "posture": "stand",
+    "look_target": [
+      0.0,
+      1.55,
+      2.0
+    ],
+    "hands": {
+      "left": [
+        0.26,
+        0.88,
+        0.12
+      ],
+      "right": [
+        -0.26,
+        0.88,
+        0.12
+      ]
+    },
+    "expression": {
+      "mood": "neutral",
+      "intensity": 0.3
+    }
+  },
+  "environment": {
+    "sky_color": "#f4f5f7",
+    "fog_density": 0.018,
+    "light_intensity": 1.05
+  },
+  "objects": {},
+  "daily_steps": {
+    "date": "2026-12-28",
+    "count": 0
+  },
+  "step_count": 0,
+  "total_estimated_tokens": 0,
+  "last_api_latency_ms": 0,
+  "updated_at": "2026-12-28T21:28:37.060556+08:00"
+}

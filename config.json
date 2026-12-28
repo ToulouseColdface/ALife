@@ -1,0 +1,37 @@
+{
+  "mode": "live",
+  "active_group": "D",
+  "max_daily_steps": 200,
+  "loop_interval_ms": 800,
+  "compression_interval": 20,
+  "groups": {
+    "A": {
+      "label": "A (纯文本)",
+      "vision": false,
+      "body": false,
+      "memory": false,
+      "world_edit": false
+    },
+    "B": {
+      "label": "B (无记忆具身)",
+      "vision": true,
+      "body": true,
+      "memory": false,
+      "world_edit": false
+    },
+    "C": {
+      "label": "C (记忆具身)",
+      "vision": true,
+      "body": true,
+      "memory": true,
+      "world_edit": false
+    },
+    "D": {
+      "label": "D (完整造物)",
+      "vision": true,
+      "body": true,
+      "memory": true,
+      "world_edit": true
+    }
+  }
+}
